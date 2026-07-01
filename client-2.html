@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-ar="أوريون — قصة عميل | HUS." data-en="Orion — Client Story | HUS.">أوريون — قصة عميل | HUS.</title>
+  <link rel="stylesheet" href="css/client.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&family=Cairo:wght@300;400;500;600;700;900&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════ TOP BAR ═══════ -->
+  <nav class="cs-topbar" id="topbar">
+    <a href="index.html#work" class="cs-back">
+      <span class="cs-back-arrow">→</span>
+      <span data-ar="رجوع للأعمال" data-en="Back to Work">رجوع للأعمال</span>
+    </a>
+    <a href="index.html" class="cs-topbar-logo">HUS.</a>
+    <button class="cs-lang-toggle" id="langToggle" aria-label="Switch language">
+      <span class="lang-ar active">ع</span>
+      <span class="lang-sep">/</span>
+      <span class="lang-en">EN</span>
+    </button>
+  </nav>
+
+  <!-- ═══════ HERO ═══════ -->
+  <section class="cs-hero">
+    <p class="cs-hero-eyebrow reveal">
+      <span class="dot"></span>
+      <span data-ar="قصة عميل" data-en="Client Story">قصة عميل</span>
+    </p>
+
+    <div class="cs-client-logo-wrap reveal">
+      <img class="cs-client-logo" src="images/client-2-logo.png" alt="Orion"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+      <div class="cs-client-logo-placeholder">O</div>
+    </div>
+
+    <h1 class="cs-hero-title reveal" data-ar="أوريون" data-en="Orion">أوريون</h1>
+
+    <p class="cs-hero-sub reveal"
+       data-ar="تصميم منتج متكامل لمنصة تحليلات أوريون — رسمنا 47 مسار مستخدم وخفضنا وقت الإعداد بنسبة 60% وأطلقنا نظام تصميم يستخدمه 12 فريق منتج."
+       data-en="End-to-end product design for Orion's analytics platform — we mapped 47 user flows, cut onboarding time by 60%, and shipped a design system used across 12 product teams.">
+      تصميم منتج متكامل لمنصة تحليلات أوريون — رسمنا 47 مسار مستخدم وخفضنا وقت الإعداد بنسبة 60% وأطلقنا نظام تصميم يستخدمه 12 فريق منتج.
+    </p>
+
+    <div class="cs-hero-actions reveal">
+      <a href="https://orion.example.com" target="_blank" rel="noopener" class="btn btn-primary">
+        <span data-ar="زيارة الموقع" data-en="Visit Website">زيارة الموقع</span>
+        <span class="btn-arrow">↗</span>
+      </a>
+      <a href="index.html#contact" class="btn btn-ghost" data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</a>
+    </div>
+
+    <div class="cs-hero-tags reveal">
+      <span data-ar="تصميم منتج" data-en="Product Design">تصميم منتج</span>
+      <span data-ar="بحث UX" data-en="UX Research">بحث UX</span>
+      <span data-ar="نماذج أولية" data-en="Prototyping">نماذج أولية</span>
+    </div>
+  </section>
+
+  <!-- ═══════ VIDEO ═══════ -->
+  <section class="cs-video-section reveal">
+    <div class="cs-video-wrap">
+      <video class="cs-video" id="csVideo" poster="images/client-2-cover.jpg" preload="metadata">
+        <source src="videos/client-2.mp4" type="video/mp4" />
+      </video>
+      <button class="cs-video-play-btn" id="csVideoPlayBtn" aria-label="Play video">
+        <span class="cs-video-play-circle">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6 4l14 8-14 8V4z" fill="#080808"/></svg>
+        </span>
+      </button>
+      <div class="cs-video-placeholder hidden" id="csVideoPlaceholder">
+        <div class="cs-play-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6 4l14 8-14 8V4z" stroke="white" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <p class="cs-video-placeholder-text" data-ar="أضف client-2.mp4 إلى /videos/" data-en="Add client-2.mp4 to /videos/">أضف client-2.mp4 إلى /videos/</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ ABOUT ═══════ -->
+  <section class="cs-about">
+    <p class="cs-section-eyebrow reveal">
+      <span class="dot"></span>
+      <span data-ar="عن المشروع" data-en="About the Project">عن المشروع</span>
+    </p>
+    <h2 class="cs-section-title reveal"
+        data-ar="تصميم منتج يُستخدم فعلاً"
+        data-en="Product Design That Gets Used">
+      تصميم منتج يُستخدم فعلاً
+    </h2>
+
+    <p class="cs-about-text reveal"
+       data-ar="جاءتنا أوريون بمنصة تحليلات قوية من الناحية التقنية لكنها صعبة الاستخدام لغير المطورين. مهمتنا كانت واضحة: تحويل هذه الأداة إلى منتج يحبه كل أعضاء الفريق."
+       data-en="Orion came to us with a technically powerful analytics platform that was difficult to use for non-developers. Our mission was clear: transform this tool into a product that every team member would love.">
+      جاءتنا أوريون بمنصة تحليلات قوية من الناحية التقنية لكنها صعبة الاستخدام لغير المطورين. مهمتنا كانت واضحة: تحويل هذه الأداة إلى منتج يحبه كل أعضاء الفريق.
+    </p>
+    <p class="cs-about-text reveal"
+       data-ar="أجرينا 23 جلسة بحث مستخدم وبنينا نظام تصميم كاملاً من الصفر ثم طورنا واجهة جديدة تماماً. النتيجة كانت انخفاض وقت الإعداد بنسبة 60% وارتفاع رضا المستخدمين إلى 94%."
+       data-en="We ran 23 user research sessions, built a complete design system from scratch, and developed an entirely new interface. The result was a 60% drop in onboarding time and user satisfaction reaching 94%.">
+      أجرينا 23 جلسة بحث مستخدم وبنينا نظام تصميم كاملاً من الصفر ثم طورنا واجهة جديدة تماماً. النتيجة كانت انخفاض وقت الإعداد بنسبة 60% وارتفاع رضا المستخدمين إلى 94%.
+    </p>
+
+    <div class="cs-stats-row">
+      <div class="cs-stat reveal">
+        <span class="cs-stat-num" data-target="60">0</span><span style="font-size:28px;">%</span>
+        <span class="cs-stat-label" data-ar="تخفيض وقت الإعداد" data-en="Onboarding Time Reduction">تخفيض وقت الإعداد</span>
+      </div>
+      <div class="cs-stat reveal">
+        <span class="cs-stat-num" data-target="47">0</span>
+        <span class="cs-stat-label" data-ar="مسار مستخدم مُرسوم" data-en="User Flows Mapped">مسار مستخدم مُرسوم</span>
+      </div>
+      <div class="cs-stat reveal">
+        <span class="cs-stat-num" data-target="94">0</span><span style="font-size:28px;">%</span>
+        <span class="cs-stat-label" data-ar="رضا المستخدمين" data-en="User Satisfaction">رضا المستخدمين</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ GALLERY ═══════ -->
+  <section class="cs-gallery">
+    <div class="cs-gallery-header reveal">
+      <p class="cs-section-eyebrow">
+        <span class="dot"></span>
+        <span data-ar="معرض الأعمال" data-en="Project Gallery">معرض الأعمال</span>
+      </p>
+      <h2 class="cs-section-title" data-ar="لقطات من المشروع" data-en="Snapshots From the Project">لقطات من المشروع</h2>
+    </div>
+
+    <div class="cs-gallery-grid">
+      <div class="cs-gallery-item reveal">
+        <div class="cs-gallery-img-wrap">
+          <img class="cs-gallery-img" src="images/client-2-gallery-1.jpg" alt="Orion gallery 1"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="cs-gallery-placeholder">
+            <span class="cs-gallery-placeholder-num">01</span>
+            <span class="cs-gallery-placeholder-hint" data-ar="أضف client-2-gallery-1.jpg" data-en="Add client-2-gallery-1.jpg">أضف client-2-gallery-1.jpg</span>
+          </div>
+          <div class="cs-gallery-overlay"><span class="cs-gallery-zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="white" stroke-width="1.4"/><path d="M21 21l-4.3-4.3" stroke="white" stroke-width="1.4" stroke-linecap="round"/><path d="M11 8v6M8 11h6" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg></span></div>
+        </div>
+      </div>
+      <div class="cs-gallery-item reveal">
+        <div class="cs-gallery-img-wrap">
+          <img class="cs-gallery-img" src="images/client-2-gallery-2.jpg" alt="Orion gallery 2"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="cs-gallery-placeholder">
+            <span class="cs-gallery-placeholder-num">02</span>
+            <span class="cs-gallery-placeholder-hint" data-ar="أضف client-2-gallery-2.jpg" data-en="Add client-2-gallery-2.jpg">أضف client-2-gallery-2.jpg</span>
+          </div>
+          <div class="cs-gallery-overlay"><span class="cs-gallery-zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="white" stroke-width="1.4"/><path d="M21 21l-4.3-4.3" stroke="white" stroke-width="1.4" stroke-linecap="round"/><path d="M11 8v6M8 11h6" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg></span></div>
+        </div>
+      </div>
+      <div class="cs-gallery-item reveal">
+        <div class="cs-gallery-img-wrap">
+          <img class="cs-gallery-img" src="images/client-2-gallery-3.jpg" alt="Orion gallery 3"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="cs-gallery-placeholder">
+            <span class="cs-gallery-placeholder-num">03</span>
+            <span class="cs-gallery-placeholder-hint" data-ar="أضف client-2-gallery-3.jpg" data-en="Add client-2-gallery-3.jpg">أضف client-2-gallery-3.jpg</span>
+          </div>
+          <div class="cs-gallery-overlay"><span class="cs-gallery-zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="white" stroke-width="1.4"/><path d="M21 21l-4.3-4.3" stroke="white" stroke-width="1.4" stroke-linecap="round"/><path d="M11 8v6M8 11h6" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg></span></div>
+        </div>
+      </div>
+      <div class="cs-gallery-item reveal">
+        <div class="cs-gallery-img-wrap">
+          <img class="cs-gallery-img" src="images/client-2-gallery-4.jpg" alt="Orion gallery 4"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="cs-gallery-placeholder">
+            <span class="cs-gallery-placeholder-num">04</span>
+            <span class="cs-gallery-placeholder-hint" data-ar="أضف client-2-gallery-4.jpg" data-en="Add client-2-gallery-4.jpg">أضف client-2-gallery-4.jpg</span>
+          </div>
+          <div class="cs-gallery-overlay"><span class="cs-gallery-zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="white" stroke-width="1.4"/><path d="M21 21l-4.3-4.3" stroke="white" stroke-width="1.4" stroke-linecap="round"/><path d="M11 8v6M8 11h6" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ LIGHTBOX ═══════ -->
+  <div class="cs-lightbox" id="csLightbox">
+    <button class="cs-lightbox-nav cs-lightbox-prev" id="csLightboxPrev" aria-label="Previous">←</button>
+    <div class="cs-lightbox-img-wrap">
+      <button class="cs-lightbox-close" id="csLightboxClose" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <img class="cs-lightbox-img" id="csLightboxImg" src="" alt="" />
+    </div>
+    <button class="cs-lightbox-nav cs-lightbox-next" id="csLightboxNext" aria-label="Next">→</button>
+  </div>
+
+  <!-- ═══════ CTA ═══════ -->
+  <section class="cs-cta">
+    <div class="cs-cta-box reveal">
+      <div class="cs-cta-star">
+        <svg viewBox="0 0 80 80" fill="none"><path d="M40 0L44.5 35.5L80 40L44.5 44.5L40 80L35.5 44.5L0 40L35.5 35.5Z" fill="white"/></svg>
+      </div>
+      <h3 class="cs-cta-title" data-ar="شاهد أوريون مباشرة" data-en="See Orion Live">شاهد أوريون مباشرة</h3>
+      <p class="cs-cta-sub" data-ar="تصفّح المنصة الفعلية التي صممناها لهم." data-en="Browse the actual platform we designed for them.">تصفّح المنصة الفعلية التي صممناها لهم.</p>
+      <a href="https://orion.example.com" target="_blank" rel="noopener" class="btn btn-primary cs-cta-website-btn">
+        <span data-ar="زيارة orion.com" data-en="Visit orion.com">زيارة orion.com</span>
+        <span class="btn-arrow">↗</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════ NEXT CLIENT ═══════ -->
+  <section class="cs-next">
+    <div class="cs-next-inner">
+      <div>
+        <span class="cs-next-label" data-ar="العميل التالي" data-en="Next Client">العميل التالي</span>
+        <a href="client-3.html" class="cs-next-link">
+          <span data-ar="نوفا إيديتوريال" data-en="Nova Editorial">نوفا إيديتوريال</span>
+          <span class="cs-next-link-arrow">↗</span>
+        </a>
+      </div>
+      <a href="index.html" class="cs-home-link" data-ar="كل الأعمال" data-en="All Work">كل الأعمال</a>
+    </div>
+  </section>
+
+  <footer class="cs-footer">
+    <span data-ar="© 2025 HUS. وكالة — جميع الحقوق محفوظة." data-en="© 2025 HUS. Agency — All rights reserved.">© 2025 HUS. وكالة — جميع الحقوق محفوظة.</span>
+  </footer>
+
+  <script src="js/client.js"></script>
+</body>
+</html>

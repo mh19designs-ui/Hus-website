@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HUS. وكالة</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&family=Cairo:wght@300;400;500;600;700;900&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════ CURSOR ═══════ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ═══════ NAV ═══════ -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">HUS.</a>
+
+    <ul class="nav-links">
+      <li><a href="#work"     data-ar="أعمالنا"   data-en="Work">أعمالنا</a></li>
+      <li><a href="#services" data-ar="خدماتنا"   data-en="Services">خدماتنا</a></li>
+      <li><a href="#process"  data-ar="منهجيتنا"  data-en="Process">منهجيتنا</a></li>
+      <li><a href="#about"    data-ar="عنّا"       data-en="About">عنّا</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+        <span class="lang-ar active">ع</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-en">EN</span>
+      </button>
+      <a href="#contact" class="nav-cta" data-ar="تواصل معنا" data-en="Let's Talk">تواصل معنا</a>
+    </div>
+
+    <div class="nav-mobile-right">
+      <button class="lang-toggle lang-toggle-mobile" id="langToggleMobile" aria-label="Switch language">
+        <span class="lang-ar active">ع</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-en">EN</span>
+      </button>
+      <button class="nav-hamburger" id="hamburger" aria-label="القائمة">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════ MOBILE MENU ═══════ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#work"     class="mobile-link" data-ar="أعمالنا"   data-en="Work">أعمالنا</a></li>
+      <li><a href="#services" class="mobile-link" data-ar="خدماتنا"   data-en="Services">خدماتنا</a></li>
+      <li><a href="#process"  class="mobile-link" data-ar="منهجيتنا"  data-en="Process">منهجيتنا</a></li>
+      <li><a href="#about"    class="mobile-link" data-ar="عنّا"       data-en="About">عنّا</a></li>
+      <li><a href="#contact"  class="mobile-link" data-ar="تواصل معنا" data-en="Let's Talk">تواصل معنا</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════ HERO ═══════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-orb orb-1"></div>
+    <div class="hero-bg-orb orb-2"></div>
+
+    <p class="hero-eyebrow reveal">
+      <span class="dot"></span>
+      <span data-ar="وكالة إبداعية رقمية" data-en="Digital Creative Agency">وكالة إبداعية رقمية</span>
+    </p>
+
+    <!-- Arabic headline (default / main) -->
+    <h1 class="hero-headline lang-content-ar">
+      <span class="line">نبني</span>
+      <span class="line accent-line">حضوراً</span>
+      <span class="line">رقمياً</span>
+    </h1>
+
+    <!-- English headline (shown on EN switch) -->
+    <h1 class="hero-headline lang-content-en" style="display:none;">
+      <span class="line">We Build</span>
+      <span class="line accent-line">Digital</span>
+      <span class="line">Presences</span>
+    </h1>
+
+    <p class="hero-sub reveal">
+      <span data-ar="استراتيجية وتصميم وتطوير — مصنوعة للعلامات التجارية التي ترفض أن تمرّ دون أن تُلاحَظ."
+            data-en="Strategy, design, and development — forged for brands that refuse to go unnoticed.">
+        استراتيجية وتصميم وتطوير — مصنوعة للعلامات التجارية التي ترفض أن تمرّ دون أن تُلاحَظ.
+      </span>
+    </p>
+
+    <div class="hero-actions reveal">
+      <a href="#work"    class="btn btn-primary" data-ar="شاهد أعمالنا"  data-en="View Our Work">شاهد أعمالنا</a>
+      <a href="#contact" class="btn btn-ghost"   data-ar="ابدأ مشروعك"   data-en="Start a Project">ابدأ مشروعك</a>
+    </div>
+
+    <div class="star-spark spark-1">
+      <svg viewBox="0 0 60 60" fill="none"><path d="M30 0L33.5 26.5L60 30L33.5 33.5L30 60L26.5 33.5L0 30L26.5 26.5Z" fill="white"/></svg>
+    </div>
+    <div class="star-spark spark-2">
+      <svg viewBox="0 0 40 40" fill="none"><path d="M20 0L22.5 17.5L40 20L22.5 22.5L20 40L17.5 22.5L0 20L17.5 17.5Z" fill="white"/></svg>
+    </div>
+
+    <div class="hero-marquee">
+      <!-- Arabic marquee (default) -->
+      <div class="marquee-track lang-content-ar">
+        <span>هوية العلامة</span><span class="sep">✦</span>
+        <span>تصميم ويب</span><span class="sep">✦</span>
+        <span>تطوير</span><span class="sep">✦</span>
+        <span>حركة وإعلان</span><span class="sep">✦</span>
+        <span>استراتيجية</span><span class="sep">✦</span>
+        <span>هوية العلامة</span><span class="sep">✦</span>
+        <span>تصميم ويب</span><span class="sep">✦</span>
+        <span>تطوير</span><span class="sep">✦</span>
+        <span>حركة وإعلان</span><span class="sep">✦</span>
+        <span>استراتيجية</span><span class="sep">✦</span>
+        <span>هوية العلامة</span><span class="sep">✦</span>
+        <span>تصميم ويب</span><span class="sep">✦</span>
+        <span>تطوير</span><span class="sep">✦</span>
+        <span>حركة وإعلان</span><span class="sep">✦</span>
+        <span>استراتيجية</span><span class="sep">✦</span>
+      </div>
+      <!-- English marquee (hidden by default) -->
+      <div class="marquee-track lang-content-en" style="display:none;">
+        <span>Brand Identity</span><span class="sep">✦</span>
+        <span>Web Design</span><span class="sep">✦</span>
+        <span>Development</span><span class="sep">✦</span>
+        <span>Motion</span><span class="sep">✦</span>
+        <span>Strategy</span><span class="sep">✦</span>
+        <span>Brand Identity</span><span class="sep">✦</span>
+        <span>Web Design</span><span class="sep">✦</span>
+        <span>Development</span><span class="sep">✦</span>
+        <span>Motion</span><span class="sep">✦</span>
+        <span>Strategy</span><span class="sep">✦</span>
+        <span>Brand Identity</span><span class="sep">✦</span>
+        <span>Web Design</span><span class="sep">✦</span>
+        <span>Development</span><span class="sep">✦</span>
+        <span>Motion</span><span class="sep">✦</span>
+        <span>Strategy</span><span class="sep">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ STATS ═══════ -->
+  <section class="stats">
+    <div class="stats-grid">
+      <div class="stat reveal">
+        <div class="stat-row">
+          <span class="stat-number" data-target="120">0</span><span class="stat-plus">+</span>
+        </div>
+        <span class="stat-label" data-ar="مشروع مُنجز" data-en="Projects Delivered">مشروع مُنجز</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal">
+        <div class="stat-row">
+          <span class="stat-number" data-target="8">0</span><span class="stat-plus" data-ar="سنوات" data-en="yr">سنوات</span>
+        </div>
+        <span class="stat-label" data-ar="من الخبرة" data-en="In the Industry">من الخبرة</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal">
+        <div class="stat-row">
+          <span class="stat-number" data-target="98">0</span><span class="stat-plus">%</span>
+        </div>
+        <span class="stat-label" data-ar="معدل الاحتفاظ بالعملاء" data-en="Client Retention">معدل الاحتفاظ بالعملاء</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal">
+        <div class="stat-row">
+          <span class="stat-number" data-target="40">0</span><span class="stat-plus">+</span>
+        </div>
+        <span class="stat-label" data-ar="جائزة حُصِدت" data-en="Awards Won">جائزة حُصِدت</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CLIENTS ═══════ -->
+  <!--
+    CLIENT CARDS — HOW TO CUSTOMISE:
+    Each <a> links to its own showcase page (client-1.html, client-2.html, client-3.html).
+    Edit those files directly to update each client's video, gallery, logo, and website link.
+    The card thumbnail image lives in /images/client-X-cover.jpg
+  -->
+  <section class="work" id="work">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">
+        <span class="dot"></span>
+        <span data-ar="عملاؤنا" data-en="Our Clients">عملاؤنا</span>
+      </p>
+      <h2 class="section-title">
+        <span data-ar="قصص نجاح" data-en="Stories We">قصص نجاح</span><br />
+        <em><span data-ar="نفتخر بها" data-en="Are Proud Of">نفتخر بها</span></em>
+      </h2>
+    </div>
+
+    <div class="projects-grid clients-grid">
+
+      <a class="project-card reveal" href="client-1.html" data-num="01">
+        <div class="project-inner">
+          <div class="project-img-wrap">
+            <img class="project-img" src="images/client-1-cover.jpg" alt="لومينيت"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="project-placeholder">
+              <span class="placeholder-num">01</span>
+              <span class="placeholder-hint">أضف client-1-cover.jpg إلى /images/</span>
+            </div>
+            <div class="project-hover-overlay">
+              <span class="hover-label" data-ar="عرض القصة ↗" data-en="View Showcase ↗">عرض القصة ↗</span>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">01</span>
+            <div class="project-text">
+              <h3 class="project-name" data-ar="لومينيت" data-en="Luminate">لومينيت</h3>
+              <p class="project-tags-line" data-ar="هوية · ويب · حركة" data-en="Branding · Web Design · Motion">هوية · ويب · حركة</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="project-card reveal" href="client-2.html" data-num="02">
+        <div class="project-inner">
+          <div class="project-img-wrap">
+            <img class="project-img" src="images/client-2-cover.jpg" alt="أوريون"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="project-placeholder">
+              <span class="placeholder-num">02</span>
+              <span class="placeholder-hint">أضف client-2-cover.jpg إلى /images/</span>
+            </div>
+            <div class="project-hover-overlay">
+              <span class="hover-label" data-ar="عرض القصة ↗" data-en="View Showcase ↗">عرض القصة ↗</span>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">02</span>
+            <div class="project-text">
+              <h3 class="project-name" data-ar="أوريون" data-en="Orion">أوريون</h3>
+              <p class="project-tags-line" data-ar="تصميم منتج" data-en="Product Design">تصميم منتج</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="project-card reveal" href="client-3.html" data-num="03">
+        <div class="project-inner">
+          <div class="project-img-wrap">
+            <img class="project-img" src="images/client-3-cover.jpg" alt="نوفا"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="project-placeholder">
+              <span class="placeholder-num">03</span>
+              <span class="placeholder-hint">أضف client-3-cover.jpg إلى /images/</span>
+            </div>
+            <div class="project-hover-overlay">
+              <span class="hover-label" data-ar="عرض القصة ↗" data-en="View Showcase ↗">عرض القصة ↗</span>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">03</span>
+            <div class="project-text">
+              <h3 class="project-name" data-ar="نوفا إيديتوريال" data-en="Nova Editorial">نوفا إيديتوريال</h3>
+              <p class="project-tags-line" data-ar="إخراج فني" data-en="Art Direction">إخراج فني</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ═══════ SERVICES ═══════ -->
+  <section class="services" id="services">
+    <div class="services-inner">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">
+          <span class="dot"></span>
+          <span data-ar="ما نقدّمه" data-en="What We Do">ما نقدّمه</span>
+        </p>
+        <h2 class="section-title">
+          <span data-ar="قدراتنا" data-en="Capabilities">قدراتنا</span><br />
+          <em><span data-ar="مصنوعة للنمو" data-en="Built to Scale">مصنوعة للنمو</span></em>
+        </h2>
+      </div>
+
+      <div class="services-list">
+
+        <div class="service-item reveal">
+          <div class="service-number">01</div>
+          <div class="service-content">
+            <h3 data-ar="هوية العلامة التجارية" data-en="Brand Identity">هوية العلامة التجارية</h3>
+            <p data-ar="شعارات وأنظمة بصرية وأسلوب صوتي — نبني هويات ذات معنى تصمد في كل نقطة تواصل."
+               data-en="Logos, visual systems, tone of voice — we craft identities that mean something and hold up at every touchpoint.">
+              شعارات وأنظمة بصرية وأسلوب صوتي — نبني هويات ذات معنى تصمد في كل نقطة تواصل.
+            </p>
+          </div>
+          <div class="service-tags">
+            <span data-ar="شعار" data-en="Logo">شعار</span>
+            <span data-ar="دليل هوية" data-en="Guidelines">دليل هوية</span>
+            <span data-ar="طباعة" data-en="Typography">طباعة</span>
+          </div>
+          <div class="service-icon">
+            <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="white" stroke-width="1.2"/><path d="M10 16h12M16 10v12" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+
+        <div class="service-divider"></div>
+
+        <div class="service-item reveal">
+          <div class="service-number">02</div>
+          <div class="service-content">
+            <h3 data-ar="تصميم المواقع" data-en="Web Design">تصميم المواقع</h3>
+            <p data-ar="واجهات تبدو وكأنها لا مفر منها. كل شاشة مبنية للوضوح والتدفق والتجربة التي يستحقها جمهورك."
+               data-en="Interfaces that feel inevitable. Every screen built for clarity, flow, and the emotional experience your audience deserves.">
+              واجهات تبدو وكأنها لا مفر منها. كل شاشة مبنية للوضوح والتدفق والتجربة التي يستحقها جمهورك.
+            </p>
+          </div>
+          <div class="service-tags">
+            <span>UI/UX</span>
+            <span data-ar="نماذج أولية" data-en="Prototypes">نماذج أولية</span>
+            <span data-ar="أنظمة" data-en="Systems">أنظمة</span>
+          </div>
+          <div class="service-icon">
+            <svg viewBox="0 0 32 32" fill="none"><rect x="4" y="8" width="24" height="17" rx="2" stroke="white" stroke-width="1.2"/><path d="M10 25v2M22 25v2M7 25h18" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+
+        <div class="service-divider"></div>
+
+        <div class="service-item reveal">
+          <div class="service-number">03</div>
+          <div class="service-content">
+            <h3 data-ar="التطوير البرمجي" data-en="Development">التطوير البرمجي</h3>
+            <p data-ar="كود عالي الأداء وقابل للوصول وجاهز للإنتاج. نبني ما نصممه — دون أي فقد في الترجمة بين الرؤية والواقع."
+               data-en="Performant, accessible, production-ready code. We build what we design — no translation loss between vision and reality.">
+              كود عالي الأداء وقابل للوصول وجاهز للإنتاج. نبني ما نصممه — دون أي فقد في الترجمة بين الرؤية والواقع.
+            </p>
+          </div>
+          <div class="service-tags">
+            <span>React</span><span>Next.js</span><span>WebGL</span>
+          </div>
+          <div class="service-icon">
+            <svg viewBox="0 0 32 32" fill="none"><path d="M8 12L4 16l4 4M24 12l4 4-4 4M14 22l4-12" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+        <div class="service-divider"></div>
+
+        <div class="service-item reveal">
+          <div class="service-number">04</div>
+          <div class="service-content">
+            <h3 data-ar="الحركة والتحريك" data-en="Motion &amp; Animation">الحركة والتحريك</h3>
+            <p data-ar="من التفاعلات الدقيقة إلى حملات الحركة الكاملة — حركة ترشد وتبهج وتحوّل."
+               data-en="From microinteractions to full motion campaigns — movement that guides, delights, and converts.">
+              من التفاعلات الدقيقة إلى حملات الحركة الكاملة — حركة ترشد وتبهج وتحوّل.
+            </p>
+          </div>
+          <div class="service-tags">
+            <span>GSAP</span><span>After Effects</span><span>3D</span>
+          </div>
+          <div class="service-icon">
+            <svg viewBox="0 0 32 32" fill="none"><path d="M6 16c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke="white" stroke-width="1.2" stroke-linecap="round"/><path d="M6 16l4-4M6 16l4 4" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ PROCESS ═══════ -->
+  <section class="process" id="process">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">
+        <span class="dot"></span>
+        <span data-ar="كيف نعمل" data-en="How We Work">كيف نعمل</span>
+      </p>
+      <h2 class="section-title">
+        <span data-ar="المنهجية" data-en="The Process">المنهجية</span><br />
+        <em><span data-ar="خلف كل مشروع" data-en="Behind the Work">خلف كل مشروع</span></em>
+      </h2>
+    </div>
+
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="ps-marker"><div class="ps-ring"></div><div class="ps-dot"></div></div>
+        <div class="ps-content">
+          <span class="ps-label" data-ar="الاستكشاف" data-en="Discovery">الاستكشاف</span>
+          <h3 data-ar="نستمع قبل أن نصمم" data-en="We Listen Before We Design">نستمع قبل أن نصمم</h3>
+          <p data-ar="ورش عمل معمّقة لفهم عملك وجمهورك وما تسعى فعلاً إلى تحقيقه."
+             data-en="Deep-dive workshops to understand your business, your audience, and what you're actually trying to achieve.">
+            ورش عمل معمّقة لفهم عملك وجمهورك وما تسعى فعلاً إلى تحقيقه.
+          </p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="ps-marker"><div class="ps-ring"></div><div class="ps-dot"></div></div>
+        <div class="ps-content">
+          <span class="ps-label" data-ar="الاستراتيجية" data-en="Strategy">الاستراتيجية</span>
+          <h3 data-ar="التوجيه قبل التنفيذ" data-en="Direction Before Execution">التوجيه قبل التنفيذ</h3>
+          <p data-ar="بنية العلامة واستراتيجية المحتوى وخريطة الموقع — الإطار غير المرئي الذي يجعل كل شيء متماسكاً."
+             data-en="Brand architecture, content strategy, sitemap — the invisible framework that makes everything else coherent.">
+            بنية العلامة واستراتيجية المحتوى وخريطة الموقع — الإطار غير المرئي الذي يجعل كل شيء متماسكاً.
+          </p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="ps-marker"><div class="ps-ring"></div><div class="ps-dot"></div></div>
+        <div class="ps-content">
+          <span class="ps-label" data-ar="التصميم" data-en="Design">التصميم</span>
+          <h3 data-ar="لغة بصرية مُصنوعة باتقان" data-en="Visual Language, Crafted">لغة بصرية مُصنوعة باتقان</h3>
+          <p data-ar="من لوحات الإلهام إلى النماذج عالية الدقة. نُصقّل حتى يستحق التصميم مكانه، لا مجرد ملء الفراغ."
+             data-en="Moodboards to high-fidelity prototypes. We refine until the design earns its place, not just fills the space.">
+            من لوحات الإلهام إلى النماذج عالية الدقة. نُصقّل حتى يستحق التصميم مكانه، لا مجرد ملء الفراغ.
+          </p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="ps-marker"><div class="ps-ring"></div><div class="ps-dot"></div></div>
+        <div class="ps-content">
+          <span class="ps-label" data-ar="البناء والإطلاق" data-en="Build &amp; Launch">البناء والإطلاق</span>
+          <h3 data-ar="مُطلَق. مُصقَّل. حيّ." data-en="Shipped. Polished. Alive.">مُطلَق. مُصقَّل. حيّ.</h3>
+          <p data-ar="كود نظيف وضبط جودة صارم وتسليم يمكّن فريقك من امتلاك ما بنيناه معاً."
+             data-en="Clean code, rigorous QA, and a handoff that empowers your team to own what we built together.">
+            كود نظيف وضبط جودة صارم وتسليم يمكّن فريقك من امتلاك ما بنيناه معاً.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ TESTIMONIALS ═══════ -->
+  <section class="testimonials" id="about">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">
+        <span class="dot"></span>
+        <span data-ar="أصوات عملائنا" data-en="Client Voices">أصوات عملائنا</span>
+      </p>
+      <h2 class="section-title">
+        <span data-ar="ما يقوله" data-en="What People">ما يقوله</span><br />
+        <em><span data-ar="عملاؤنا عن HUS." data-en="Say About HUS.">عملاؤنا عن HUS.</span></em>
+      </h2>
+    </div>
+
+    <div class="testimonial-slider">
+      <div class="testimonial-track" id="testimonialTrack">
+        <div class="testimonial-card">
+          <div class="tcard-quote">"</div>
+          <p data-ar="لم تمنحنا HUS. موقعاً فحسب، بل أعطتنا حضوراً. أصبح المشروع نقطة المرجع لكل ما تفعله علامتنا التجارية الآن."
+             data-en="HUS. gave us more than a website — they gave us a presence. The project became the reference point for everything our brand does now.">
+            لم تمنحنا HUS. موقعاً فحسب، بل أعطتنا حضوراً. أصبح المشروع نقطة المرجع لكل ما تفعله علامتنا التجارية الآن.
+          </p>
+          <div class="tcard-author">
+            <div class="tcard-avatar av-1"></div>
+            <div>
+              <strong>Sarah Mitchell</strong>
+              <span data-ar="الرئيسة التنفيذية، مجموعة لومينيت" data-en="CEO, Luminate Group">الرئيسة التنفيذية، مجموعة لومينيت</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="tcard-quote">"</div>
+          <p data-ar="الاهتمام بالتفاصيل كان شيئاً لم نره في أي وكالة أخرى. طرحوا أسئلة لم يخطر ببال أحد غيرهم."
+             data-en="The attention to detail was something we hadn't seen from any other agency. They asked questions nobody else thought to ask.">
+            الاهتمام بالتفاصيل كان شيئاً لم نره في أي وكالة أخرى. طرحوا أسئلة لم يخطر ببال أحد غيرهم.
+          </p>
+          <div class="tcard-author">
+            <div class="tcard-avatar av-2"></div>
+            <div>
+              <strong>James Okafor</strong>
+              <span data-ar="المؤسس، أوريون لابز" data-en="Founder, Orion Labs">المؤسس، أوريون لابز</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="tcard-quote">"</div>
+          <p data-ar="أعمال الحركة وحدها تستحق الأمر. يعلّق المستخدمون على مدى روعة الموقع. هذا الشعور يترجم مباشرةً إلى ثقة وإيرادات."
+             data-en="The motion work alone was worth it. Users comment on how the site feels. That feeling translates directly into trust and revenue.">
+            أعمال الحركة وحدها تستحق الأمر. يعلّق المستخدمون على مدى روعة الموقع. هذا الشعور يترجم مباشرةً إلى ثقة وإيرادات.
+          </p>
+          <div class="tcard-author">
+            <div class="tcard-avatar av-3"></div>
+            <div>
+              <strong>Mara Löve</strong>
+              <span data-ar="المديرة الإبداعية، نوفا" data-en="Creative Director, Nova">المديرة الإبداعية، نوفا</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn" id="prevBtn" aria-label="السابق">←</button>
+        <div class="slider-dots" id="sliderDots">
+          <span class="sdot active"></span>
+          <span class="sdot"></span>
+          <span class="sdot"></span>
+        </div>
+        <button class="slider-btn" id="nextBtn" aria-label="التالي">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CONTACT ═══════ -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-star">
+        <svg viewBox="0 0 80 80" fill="none"><path d="M40 0L44.5 35.5L80 40L44.5 44.5L40 80L35.5 44.5L0 40L35.5 35.5Z" fill="white"/></svg>
+      </div>
+      <p class="section-eyebrow reveal">
+        <span class="dot"></span>
+        <span data-ar="تواصل معنا" data-en="Get In Touch">تواصل معنا</span>
+      </p>
+      <h2 class="contact-heading reveal">
+        <span data-ar="مستعد لبناء" data-en="Ready to Build">مستعد لبناء</span><br />
+        <em><span data-ar="شيء لا يُنسى؟" data-en="Something Unforgettable?">شيء لا يُنسى؟</span></em>
+      </h2>
+      <p class="contact-sub reveal"
+         data-ar="أخبرنا عن مشروعك وسنرد عليك خلال 24 ساعة."
+         data-en="Tell us about your project and we'll get back to you within 24 hours.">
+        أخبرنا عن مشروعك وسنرد عليك خلال 24 ساعة.
+      </p>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name" data-ar="اسمك" data-en="Your Name">اسمك</label>
+            <input type="text" id="name" name="name"
+              data-placeholder-ar="محمد علي" data-placeholder-en="John Doe"
+              placeholder="محمد علي" required />
+          </div>
+          <div class="form-group">
+            <label for="email" data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</label>
+            <input type="email" id="email" name="email"
+              data-placeholder-ar="example@company.com" data-placeholder-en="john@company.com"
+              placeholder="example@company.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="service" data-ar="الخدمة المطلوبة" data-en="Service Needed">الخدمة المطلوبة</label>
+          <select id="service" name="service">
+            <option value="" disabled selected data-ar="اختر خدمة" data-en="Select a service">اختر خدمة</option>
+            <option data-ar="هوية العلامة التجارية" data-en="Brand Identity">هوية العلامة التجارية</option>
+            <option data-ar="تصميم المواقع" data-en="Web Design">تصميم المواقع</option>
+            <option data-ar="التطوير البرمجي" data-en="Development">التطوير البرمجي</option>
+            <option data-ar="الحركة والتحريك" data-en="Motion &amp; Animation">الحركة والتحريك</option>
+            <option data-ar="مشروع متكامل" data-en="Full Project">مشروع متكامل</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message" data-ar="وصف المشروع" data-en="Project Brief">وصف المشروع</label>
+          <textarea id="message" name="message" rows="5"
+            data-placeholder-ar="أخبرنا عن رؤيتك والجدول الزمني والميزانية…"
+            data-placeholder-en="Tell us about your vision, timeline, and budget…"
+            placeholder="أخبرنا عن رؤيتك والجدول الزمني والميزانية…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <span class="btn-text" data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</span>
+          <span class="btn-arrow">↗</span>
+        </button>
+        <p class="form-note" data-ar="لا بريد مزعج أبداً. نتعامل مع صندوق بريدك كما نتعامل مع صندوقنا."
+           data-en="No spam. Ever. We treat your inbox like our own.">
+          لا بريد مزعج أبداً. نتعامل مع صندوق بريدك كما نتعامل مع صندوقنا.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════ FOOTER ═══════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="footer-logo">HUS.</a>
+        <p data-ar="نبني حضوراً رقمياً للعلامات التجارية التي ترفض أن تمرّ دون أن تُلاحَظ."
+           data-en="We build digital presences for brands that refuse to go unnoticed.">
+          نبني حضوراً رقمياً للعلامات التجارية التي ترفض أن تمرّ دون أن تُلاحَظ.
+        </p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="LinkedIn">LI</a>
+          <a href="#" aria-label="Dribbble">DR</a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <strong data-ar="الوكالة" data-en="Agency">الوكالة</strong>
+        <a href="#work"     data-ar="أعمالنا"   data-en="Work">أعمالنا</a>
+        <a href="#services" data-ar="خدماتنا"   data-en="Services">خدماتنا</a>
+        <a href="#process"  data-ar="منهجيتنا"  data-en="Process">منهجيتنا</a>
+        <a href="#about"    data-ar="عنّا"       data-en="About">عنّا</a>
+      </div>
+      <div class="footer-links-col">
+        <strong data-ar="الخدمات" data-en="Services">الخدمات</strong>
+        <a href="#" data-ar="هوية العلامة"  data-en="Brand Identity">هوية العلامة</a>
+        <a href="#" data-ar="تصميم المواقع" data-en="Web Design">تصميم المواقع</a>
+        <a href="#" data-ar="التطوير"       data-en="Development">التطوير</a>
+        <a href="#" data-ar="الحركة"        data-en="Motion">الحركة</a>
+      </div>
+      <div class="footer-links-col">
+        <strong data-ar="التواصل" data-en="Contact">التواصل</strong>
+        <a href="mailto:hello@hus.agency">hello@hus.agency</a>
+        <a href="#">+1 (555) 000-0000</a>
+        <a href="#" data-ar="نيويورك، نيويورك" data-en="New York, NY">نيويورك، نيويورك</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-ar="© 2025 HUS. وكالة — جميع الحقوق محفوظة."
+            data-en="© 2025 HUS. Agency — All rights reserved.">
+        © 2025 HUS. وكالة — جميع الحقوق محفوظة.
+      </span>
+      <div class="footer-big-logo" data-text="HUS.">HUS.</div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-ar="نوفا — قصة عميل | HUS." data-en="Nova — Client Story | HUS.">نوفا — قصة عميل | HUS.</title>
+  <link rel="stylesheet" href="css/client.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&family=Cairo:wght@300;400;500;600;700;900&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════ TOP BAR ═══════ -->
+  <nav class="cs-topbar" id="topbar">
+    <a href="index.html#work" class="cs-back">
+      <span class="cs-back-arrow">→</span>
+      <span data-ar="رجوع للأعمال" data-en="Back to Work">رجوع للأعمال</span>
+    </a>
+    <a href="index.html" class="cs-topbar-logo">HUS.</a>
+    <button class="cs-lang-toggle" id="langToggle" aria-label="Switch language">
+      <span class="lang-ar active">ع</span>
+      <span class="lang-sep">/</span>
+      <span class="lang-en">EN</span>
+    </button>
+  </nav>
+
+  <!-- ═══════ HERO ═══════ -->
+  <section class="cs-hero">
+    <p class="cs-hero-eyebrow reveal">
+      <span class="dot"></span>
+      <span data-ar="قصة عميل" data-en="Client Story">قصة عميل</span>
+    </p>
+
+    <div class="cs-client-logo-wrap reveal">
+      <img class="cs-client-logo" src="images/client-3-logo.png" alt="Nova"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+      <div class="cs-client-logo-placeholder">N</div>
+    </div>
+
+    <h1 class="cs-hero-title reveal" data-ar="نوفا إيديتوريال" data-en="Nova Editorial">نوفا إيديتوريال</h1>
+
+    <p class="cs-hero-sub reveal"
+       data-ar="إخراج فني لسلسلة نوفا الإعلامية الرئيسية — مزيج من الورقي والرقمي حصد جائزتين في التصميم وظهر في مجلة Communication Arts."
+       data-en="Art direction for Nova's flagship editorial series — a print and digital hybrid that won two design awards and was featured in Communication Arts.">
+      إخراج فني لسلسلة نوفا الإعلامية الرئيسية — مزيج من الورقي والرقمي حصد جائزتين في التصميم وظهر في مجلة Communication Arts.
+    </p>
+
+    <div class="cs-hero-actions reveal">
+      <a href="https://nova.example.com" target="_blank" rel="noopener" class="btn btn-primary">
+        <span data-ar="زيارة الموقع" data-en="Visit Website">زيارة الموقع</span>
+        <span class="btn-arrow">↗</span>
+      </a>
+      <a href="index.html#contact" class="btn btn-ghost" data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</a>
+    </div>
+
+    <div class="cs-hero-tags reveal">
+      <span data-ar="إخراج فني" data-en="Art Direction">إخراج فني</span>
+      <span data-ar="مطبوعات" data-en="Print">مطبوعات</span>
+      <span data-ar="رقمي" data-en="Digital">رقمي</span>
+    </div>
+  </section>
+
+  <!-- ═══════ VIDEO ═══════ -->
+  <section class="cs-video-section reveal">
+    <div class="cs-video-wrap">
+      <video class="cs-video" id="csVideo" poster="images/client-3-cover.jpg" preload="metadata">
+        <source src="videos/client-3.mp4" type="video/mp4" />
+      </video>
+      <button class="cs-video-play-btn" id="csVideoPlayBtn" aria-label="Play video">
+        <span class="cs-video-play-circle">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6 4l14 8-14 8V4z" fill="#080808"/></svg>
+        </span>
+      </button>
+      <div class="cs-video-placeholder hidden" id="csVideoPlaceholder">
+        <div class="cs-play-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6 4l14 8-14 8V4z" stroke="white" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <p class="cs-video-placeholder-text" data-ar="أضف client-3.mp4 إلى /videos/" data-en="Add client-3.mp4 to /videos/">أضف client-3.mp4 إلى /videos/</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ ABOUT ═══════ -->
+  <section class="cs-about">
+    <p class="cs-section-eyebrow reveal">
+      <span class="dot"></span>
+      <span data-ar="عن المشروع" data-en="About the Project">عن المشروع</span>
+    </p>
+    <h2 class="cs-section-title reveal"
+        data-ar="حين يلتقي الورق بالشاشة"
+        data-en="Where Print Meets Screen">
+      حين يلتقي الورق بالشاشة
+    </h2>
+
+    <p class="cs-about-text reveal"
+       data-ar="طلبت منا نوفا خلق تجربة إعلامية تجمع بين عمق المطبوعات وسرعة الرقمي. أشرفنا على الإخراج الفني الكامل — من تصميم الغلاف وتنسيق الصفحات إلى النسخة التفاعلية على الموقع."
+       data-en="Nova asked us to create a media experience that combines the depth of print with the speed of digital. We oversaw the complete art direction — from cover design and page layout to the interactive version on the website.">
+      طلبت منا نوفا خلق تجربة إعلامية تجمع بين عمق المطبوعات وسرعة الرقمي. أشرفنا على الإخراج الفني الكامل — من تصميم الغلاف وتنسيق الصفحات إلى النسخة التفاعلية على الموقع.
+    </p>
+    <p class="cs-about-text reveal"
+       data-ar="فاز المشروع بجائزتين في التصميم وظهر على غلاف Communication Arts، وأصبح النموذج الذي تُقارن به نوفا كل مشاريعها اللاحقة."
+       data-en="The project won two design awards, appeared on the cover of Communication Arts, and became the benchmark against which Nova measures all subsequent projects.">
+      فاز المشروع بجائزتين في التصميم وظهر على غلاف Communication Arts، وأصبح النموذج الذي تُقارن به نوفا كل مشاريعها اللاحقة.
+    </p>
+
+    <div class="cs-stats-row">
+      <div class="cs-stat reveal">
+        <span class="cs-stat-num" data-target="2">0</span>
+        <span class="cs-stat-label" data-ar="جائزة تصميم" data-en="Design Awards">جائزة تصميم</span>
+      </div>
+      <div class="cs-stat reveal">
+        <span class="cs-stat-num" data-target="8">0</span>
+        <span class="cs-stat-label" data-ar="أسابيع تنفيذ" data-en="Weeks to Deliver">أسابيع تنفيذ</span>
+      </div>
+      <div class="cs-stat reveal">
+        <span class="cs-stat-num" data-target="3">0</span>
+        <span class="cs-stat-label" data-ar="إصدارات موزّعة" data-en="Editions Distributed">إصدارات موزّعة</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ GALLERY ═══════ -->
+  <section class="cs-gallery">
+    <div class="cs-gallery-header reveal">
+      <p class="cs-section-eyebrow">
+        <span class="dot"></span>
+        <span data-ar="معرض الأعمال" data-en="Project Gallery">معرض الأعمال</span>
+      </p>
+      <h2 class="cs-section-title" data-ar="لقطات من المشروع" data-en="Snapshots From the Project">لقطات من المشروع</h2>
+    </div>
+
+    <div class="cs-gallery-grid">
+      <div class="cs-gallery-item reveal">
+        <div class="cs-gallery-img-wrap">
+          <img class="cs-gallery-img" src="images/client-3-gallery-1.jpg" alt="Nova gallery 1"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="cs-gallery-placeholder">
+            <span class="cs-gallery-placeholder-num">01</span>
+            <span class="cs-gallery-placeholder-hint" data-ar="أضف client-3-gallery-1.jpg" data-en="Add client-3-gallery-1.jpg">أضف client-3-gallery-1.jpg</span>
+          </div>
+          <div class="cs-gallery-overlay"><span class="cs-gallery-zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="white" stroke-width="1.4"/><path d="M21 21l-4.3-4.3" stroke="white" stroke-width="1.4" stroke-linecap="round"/><path d="M11 8v6M8 11h6" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg></span></div>
+        </div>
+      </div>
+      <div class="cs-gallery-item reveal">
+        <div class="cs-gallery-img-wrap">
+          <img class="cs-gallery-img" src="images/client-3-gallery-2.jpg" alt="Nova gallery 2"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="cs-gallery-placeholder">
+            <span class="cs-gallery-placeholder-num">02</span>
+            <span class="cs-gallery-placeholder-hint" data-ar="أضف client-3-gallery-2.jpg" data-en="Add client-3-gallery-2.jpg">أضف client-3-gallery-2.jpg</span>
+          </div>
+          <div class="cs-gallery-overlay"><span class="cs-gallery-zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="white" stroke-width="1.4"/><path d="M21 21l-4.3-4.3" stroke="white" stroke-width="1.4" stroke-linecap="round"/><path d="M11 8v6M8 11h6" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg></span></div>
+        </div>
+      </div>
+      <div class="cs-gallery-item reveal">
+        <div class="cs-gallery-img-wrap">
+          <img class="cs-gallery-img" src="images/client-3-gallery-3.jpg" alt="Nova gallery 3"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="cs-gallery-placeholder">
+            <span class="cs-gallery-placeholder-num">03</span>
+            <span class="cs-gallery-placeholder-hint" data-ar="أضف client-3-gallery-3.jpg" data-en="Add client-3-gallery-3.jpg">أضف client-3-gallery-3.jpg</span>
+          </div>
+          <div class="cs-gallery-overlay"><span class="cs-gallery-zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="white" stroke-width="1.4"/><path d="M21 21l-4.3-4.3" stroke="white" stroke-width="1.4" stroke-linecap="round"/><path d="M11 8v6M8 11h6" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg></span></div>
+        </div>
+      </div>
+      <div class="cs-gallery-item reveal">
+        <div class="cs-gallery-img-wrap">
+          <img class="cs-gallery-img" src="images/client-3-gallery-4.jpg" alt="Nova gallery 4"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="cs-gallery-placeholder">
+            <span class="cs-gallery-placeholder-num">04</span>
+            <span class="cs-gallery-placeholder-hint" data-ar="أضف client-3-gallery-4.jpg" data-en="Add client-3-gallery-4.jpg">أضف client-3-gallery-4.jpg</span>
+          </div>
+          <div class="cs-gallery-overlay"><span class="cs-gallery-zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="white" stroke-width="1.4"/><path d="M21 21l-4.3-4.3" stroke="white" stroke-width="1.4" stroke-linecap="round"/><path d="M11 8v6M8 11h6" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ LIGHTBOX ═══════ -->
+  <div class="cs-lightbox" id="csLightbox">
+    <button class="cs-lightbox-nav cs-lightbox-prev" id="csLightboxPrev" aria-label="Previous">←</button>
+    <div class="cs-lightbox-img-wrap">
+      <button class="cs-lightbox-close" id="csLightboxClose" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <img class="cs-lightbox-img" id="csLightboxImg" src="" alt="" />
+    </div>
+    <button class="cs-lightbox-nav cs-lightbox-next" id="csLightboxNext" aria-label="Next">→</button>
+  </div>
+
+  <!-- ═══════ CTA ═══════ -->
+  <section class="cs-cta">
+    <div class="cs-cta-box reveal">
+      <div class="cs-cta-star">
+        <svg viewBox="0 0 80 80" fill="none"><path d="M40 0L44.5 35.5L80 40L44.5 44.5L40 80L35.5 44.5L0 40L35.5 35.5Z" fill="white"/></svg>
+      </div>
+      <h3 class="cs-cta-title" data-ar="شاهد نوفا مباشرة" data-en="See Nova Live">شاهد نوفا مباشرة</h3>
+      <p class="cs-cta-sub" data-ar="تصفّح الموقع الفعلي الذي صممناه لهم." data-en="Browse the actual website we designed for them.">تصفّح الموقع الفعلي الذي صممناه لهم.</p>
+      <a href="https://nova.example.com" target="_blank" rel="noopener" class="btn btn-primary cs-cta-website-btn">
+        <span data-ar="زيارة nova.com" data-en="Visit nova.com">زيارة nova.com</span>
+        <span class="btn-arrow">↗</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════ NEXT (back to first) ═══════ -->
+  <section class="cs-next">
+    <div class="cs-next-inner">
+      <div>
+        <span class="cs-next-label" data-ar="العميل الأول" data-en="First Client">العميل الأول</span>
+        <a href="client-1.html" class="cs-next-link">
+          <span data-ar="لومينيت" data-en="Luminate">لومينيت</span>
+          <span class="cs-next-link-arrow">↗</span>
+        </a>
+      </div>
+      <a href="index.html" class="cs-home-link" data-ar="كل الأعمال" data-en="All Work">كل الأعمال</a>
+    </div>
+  </section>
+
+  <footer class="cs-footer">
+    <span data-ar="© 2025 HUS. وكالة — جميع الحقوق محفوظة." data-en="© 2025 HUS. Agency — All rights reserved.">© 2025 HUS. وكالة — جميع الحقوق محفوظة.</span>
+  </footer>
+
+  <script src="js/client.js"></script>
+</body>
+</html>
